@@ -1,0 +1,25 @@
+# Java
+target/
+*.jar
+*.class
+*.log
+.idea/
+*.iml
+
+# Node
+node_modules/
+dist/
+.vite/
+.vite-temp/
+
+# Uploads (runtime data)
+backend/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
